@@ -40,8 +40,12 @@
     "imageSrc": "certificates/Powerbi.jpg"
   },
   {
-    "id": 10,
+    "id": 11,
     "imageSrc": "certificates/InfotectIntern.png"
+  },
+  {
+    "id": 12,
+    "imageSrc": "certificates/TechnosigniaIntern.png"
   }
   
 ]

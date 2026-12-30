@@ -1,6 +1,18 @@
 [
   {
     "id": 1,
+    "role": "Data Analytics Intern",
+    "company": "TechnoSignia Software Training Institute",
+    "location": "Remote",
+    "startDate": "June 2026",
+    "endDate": "September 2026 ",
+    "imageSrc": "company/Technosignia.png",
+    "experiences": [
+      "Analyzed business datasets using Python, SQL, and Excel to extract meaningful insights, improve data accuracy, and support data-driven decision-making. Developed interactive Power BI dashboards and presented actionable insights through clear reports to enhance business performance and reporting efficiency."
+    ]
+  },
+  {
+    "id": 2,
     "role": "Associate L1",
     "company": "INFOTACT SOLUTIONS",
     "location": "Remote",
@@ -12,7 +24,7 @@
     ]
   },
   {
-    "id": 2,
+    "id": 3,
     "role": "Software Engineer",
     "company": "Cognizant",
     "location": "Pune",

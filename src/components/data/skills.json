@@ -16,6 +16,13 @@
     "imageSrc": "skills/python.png"
   },
   {
+    "title": "Excel",
+    "imageSrc": "skills/Excel.png"
+  },{
+    "title": "AI",
+    "imageSrc": "skills/Ai.png"
+  },
+  {
     "title": "Statistics",
     "imageSrc": "skills/statistics.png"
   }
